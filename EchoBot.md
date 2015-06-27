@@ -1,0 +1,1 @@
+Could you provide an example of how to receive messages from the chat? For example like a simple EchoBot.
